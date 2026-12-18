@@ -810,9 +810,19 @@
   overflow-x: auto;
 }
 
+/* The whole year always fits: weeks shrink below 11px in narrow cards instead of overflowing,
+   which used to clip the most recent weeks (including today) off the right edge. */
 .cal-grid {
-  display: flex;
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 11px);
   gap: 3px;
+}
+
+.cal-grid .cal-day {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
 }
 
 .cal-week {

@@ -9,12 +9,27 @@ A desktop music player for your own library, focused on consistent loudness, per
 
 Windows is the main target and the only one with a packaged installer. The code itself is cross-platform Electron.
 
+![Resona's Songs view with the queue open](docs/screenshots/songs.png)
+
+## Screenshots
+
+The screenshots use a demo library of invented artists and generated cover art.
+
+| | |
+| --- | --- |
+| ![Albums grid](docs/screenshots/albums.png) | ![A playlist with its own per-track volumes](docs/screenshots/playlist.png) |
+| **Albums** | **Playlist** with per-playlist volumes (55% and 82% apply only here) |
+| ![Now Playing with the visualizer](docs/screenshots/now-playing.png) | ![Listening statistics](docs/screenshots/statistics.png) |
+| **Now Playing** with the visualizer | **Statistics**, counted only from audio that actually played |
+| ![Loudness normalization presets](docs/screenshots/sound-settings.png) | ![Mini player](docs/screenshots/mini-player.png) |
+| **Sound settings**: loudness normalization presets | **Mini player**, can stay on top |
+
 ## Download
 
 Get the latest version from the [Releases page](../../releases/latest):
 
-- **`Resona-Setup-1.0.0.exe`**: the installer. It installs for your Windows account only, needs no admin rights, and adds Start menu and desktop shortcuts.
-- **`Resona-Portable-1.0.0.exe`**: a single file you can run without installing.
+- **`Resona-Setup-1.0.1.exe`**: the installer. It installs for your Windows account only, needs no admin rights, and adds Start menu and desktop shortcuts.
+- **`Resona-Portable-1.0.1.exe`**: a single file you can run without installing.
 
 The builds are not code-signed, so Windows SmartScreen may warn on first launch. Choose **More info › Run anyway**.
 
@@ -32,7 +47,7 @@ To uninstall, use **Settings › Apps › Installed apps** in Windows. Your libr
 ## Build from source
 
 ```powershell
-git clone https://github.com/Sir-Issa/Resona-Music-Player.git
+git clone https://github.com/Issastu/Resona-Music-Player.git
 ```
 
 ```powershell
@@ -163,7 +178,7 @@ Resona works fully offline. It connects only for features you use:
 | Installing yt-dlp | `github.com/yt-dlp/yt-dlp` | Only when you click Install |
 | Link imports | The site you paste | Only for that link |
 
-Requests carry a generic `Resona/1.0.0` user agent and no personal data.
+Requests carry a generic `Resona/1.0.1` user agent and no personal data.
 
 ## Project layout
 

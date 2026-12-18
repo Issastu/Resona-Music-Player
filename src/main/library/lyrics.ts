@@ -63,7 +63,7 @@ interface LrclibRecord {
   syncedLyrics?: string | null
 }
 
-const UA = 'Resona/1.0.0 (desktop music player)'
+const UA = 'Resona/1.0.1 (desktop music player)'
 
 /** LRCLIB (lrclib.net) is a free, open lyrics database. Only called when the user asks. */
 export async function searchLyricsOnline(trackId: number): Promise<Lyrics | null> {

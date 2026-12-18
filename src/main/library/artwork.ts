@@ -76,7 +76,7 @@ export function clearFolderArtworkCache(): void {
 
 /* ───────────── Online lookup: MusicBrainz release search → Cover Art Archive (both free & open). ───────────── */
 
-const USER_AGENT = 'Resona/1.0.0 (desktop music player)'
+const USER_AGENT = 'Resona/1.0.1 (desktop music player)'
 let lastMusicBrainzCall = 0
 
 async function musicBrainzThrottle(): Promise<void> {
