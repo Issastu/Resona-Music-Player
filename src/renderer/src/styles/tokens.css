@@ -1,0 +1,126 @@
+/* Resona design tokens. Dark is the reference theme; light mirrors it with the same structure. */
+
+:root {
+  --font-ui: 'Geist Variable', 'Segoe UI Variable Text', 'Segoe UI', system-ui, sans-serif;
+  --font-mono: 'Geist Mono Variable', 'Cascadia Mono', Consolas, monospace;
+
+  /* type scale */
+  --fs-xs: 11px;
+  --fs-sm: 12px;
+  --fs-md: 13px;
+  --fs-lg: 15px;
+  --fs-xl: 20px;
+  --fs-2xl: 28px;
+  --fs-3xl: 40px;
+
+  /* spacing */
+  --s-1: 4px;
+  --s-2: 8px;
+  --s-3: 12px;
+  --s-4: 16px;
+  --s-5: 20px;
+  --s-6: 24px;
+  --s-8: 32px;
+  --s-10: 40px;
+
+  --radius-sm: 3px;
+  --radius: 5px;
+  --radius-lg: 8px;
+
+  --titlebar-h: 40px;
+  --sidebar-w: 236px;
+  --panel-w: 332px;
+  --player-h: 80px;
+  --row-h: 34px;
+  --header-row-h: 30px;
+
+  --ease: cubic-bezier(0.2, 0, 0, 1);
+  --dur-fast: 90ms;
+  --dur: 160ms;
+  --dur-slow: 260ms;
+
+  color-scheme: dark;
+}
+
+:root[data-compact='true'] {
+  --row-h: 28px;
+  --player-h: 68px;
+  --sidebar-w: 216px;
+  --fs-md: 12.5px;
+}
+
+:root[data-animations='reduced'] {
+  --dur-fast: 0ms;
+  --dur: 80ms;
+  --dur-slow: 100ms;
+}
+
+:root[data-animations='off'] {
+  --dur-fast: 0ms;
+  --dur: 0ms;
+  --dur-slow: 0ms;
+}
+
+:root[data-animations='off'] *,
+:root[data-animations='off'] *::before,
+:root[data-animations='off'] *::after {
+  animation-duration: 0ms !important;
+  transition-duration: 0ms !important;
+}
+
+/* ───────── dark ───────── */
+:root,
+:root[data-theme='dark'] {
+  --bg: #0d0e10;
+  --bg-sunken: #0a0b0c;
+  --surface: #131417;
+  --surface-2: #18191d;
+  --surface-3: #1f2025;
+  --hover: rgba(230, 228, 223, 0.045);
+  --active: rgba(230, 228, 223, 0.08);
+  --selected: color-mix(in srgb, var(--accent) 13%, transparent);
+  --selected-strong: color-mix(in srgb, var(--accent) 22%, transparent);
+  --line: #24262b;
+  --line-strong: #2f3137;
+  --text: #e6e4df;
+  --text-2: #a9abb0;
+  --text-3: #74767c;
+  --text-4: #55575d;
+  --on-accent: #06181b;
+  --danger: #f07171;
+  --warning: #e8b45a;
+  --success: #5bd69a;
+  --shadow-pop: 0 10px 30px rgba(0, 0, 0, 0.5), 0 0 0 1px var(--line-strong);
+  --scrim: rgba(5, 6, 7, 0.62);
+  --art-placeholder: #1a1b1f;
+  --chart-grid: #23252a;
+  --focus: var(--accent);
+}
+
+/* ───────── light ───────── */
+:root[data-theme='light'] {
+  color-scheme: light;
+  --bg: #f4f3f0;
+  --bg-sunken: #ecebe7;
+  --surface: #fbfaf8;
+  --surface-2: #ffffff;
+  --surface-3: #f0efeb;
+  --hover: rgba(20, 21, 24, 0.045);
+  --active: rgba(20, 21, 24, 0.08);
+  --selected: color-mix(in srgb, var(--accent) 12%, transparent);
+  --selected-strong: color-mix(in srgb, var(--accent) 20%, transparent);
+  --line: #e0dfda;
+  --line-strong: #d2d1cb;
+  --text: #141518;
+  --text-2: #52555c;
+  --text-3: #7d8087;
+  --text-4: #a3a5aa;
+  --on-accent: #ffffff;
+  --danger: #c53b3b;
+  --warning: #9a6207;
+  --success: #1e8a57;
+  --shadow-pop: 0 10px 30px rgba(20, 21, 24, 0.14), 0 0 0 1px var(--line-strong);
+  --scrim: rgba(20, 21, 24, 0.32);
+  --art-placeholder: #e6e5e1;
+  --chart-grid: #e4e3de;
+}

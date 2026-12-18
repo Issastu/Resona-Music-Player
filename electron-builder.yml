@@ -1,0 +1,43 @@
+appId: app.resona.player
+productName: Resona
+copyright: Copyright © 2026 Resona
+directories:
+  buildResources: build
+  output: dist
+files:
+  - out/**/*
+  - package.json
+  - "!**/*.map"
+extraResources:
+  - from: build
+    to: .
+    filter:
+      - icon.png
+      - tray-*.png
+asarUnpack:
+  - node_modules/ffmpeg-static/**
+extraMetadata:
+  main: ./out/main/index.js
+win:
+  icon: build/icon.ico
+  target:
+    - target: nsis
+      arch: [x64]
+    - target: portable
+      arch: [x64]
+  artifactName: ${productName}-${version}-${arch}.${ext}
+nsis:
+  oneClick: false
+  perMachine: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: Resona
+  uninstallDisplayName: Resona
+  artifactName: ${productName}-Setup-${version}.${ext}
+portable:
+  artifactName: ${productName}-Portable-${version}.${ext}
+fileAssociations:
+  - ext: [mp3, flac, wav, m4a, aac, ogg, opus]
+    name: Audio file
+    role: Viewer

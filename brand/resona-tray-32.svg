@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <title>Resona tray glyph, 32 px</title>
+  <path fill="#E6E4DF" d="M14 2a9 9 0 1 1 0 18a9 9 0 1 1 0-18zm0 3a6 6 0 1 0 0 12a6 6 0 1 0 0-12zM5 11h3v18H5zm7.5 7.5H17L27.5 29H23z"/>
+  <circle cx="14" cy="11" r="3" fill="#E6E4DF"/>
+</svg>

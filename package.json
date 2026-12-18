@@ -1,0 +1,43 @@
+{
+  "name": "resona",
+  "productName": "Resona",
+  "version": "1.0.0",
+  "description": "Resona \u2014 a precise, personal desktop music player.",
+  "main": "./out/main/index.js",
+  "author": "Sir-Issa",
+  "homepage": "https://github.com/Sir-Issa/Resona-Music-Player",
+  "repository": { "type": "git", "url": "https://github.com/Sir-Issa/Resona-Music-Player.git" },
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "dev": "electron-vite dev",
+    "build": "electron-vite build",
+    "start": "electron-vite preview",
+    "typecheck": "tsc --noEmit -p tsconfig.node.json && tsc --noEmit -p tsconfig.web.json",
+    "test": "node --test --experimental-strip-types \"tests/**/*.test.*\"",
+    "dist": "electron-vite build && electron-builder --win",
+    "dist:dir": "electron-vite build && electron-builder --win --dir"
+  },
+  "devDependencies": {
+    "@resvg/resvg-js": "^2.6.2",
+    "@types/node": "^24.19.5",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "electron": "^45.8.1",
+    "electron-builder": "^26.18.0",
+    "electron-vite": "^6.0.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.4"
+  },
+  "dependencies": {
+    "@fontsource-variable/geist": "^5.3.1",
+    "@fontsource-variable/geist-mono": "^5.3.1",
+    "@tanstack/react-virtual": "^3.15.3",
+    "ffmpeg-static": "^5.3.0",
+    "music-metadata": "^13.6.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "zustand": "^5.1.0"
+  }
+}

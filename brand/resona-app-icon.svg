@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <title>Resona app icon</title>
+  <rect width="1024" height="1024" rx="136" fill="#0D0E10"/>
+  <rect x="2" y="2" width="1020" height="1020" rx="134" fill="none" stroke="#2A2C31" stroke-width="4"/>
+  <path fill="#E6E4DF" d="M478 206a204 204 0 1 1 0 408a204 204 0 1 1 0-408zm0 68a136 136 0 1 0 0 272a136 136 0 1 0 0-272zM274 410h68v408h-68zm170 170h102l238 238H682z"/>
+  <circle cx="478" cy="410" r="68" fill="#3AD7EA"/>
+</svg>
