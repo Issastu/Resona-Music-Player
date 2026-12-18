@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="brand/png/resona-logo-horizontal-dark@2x.png" alt="Resona" width="320">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="brand/png/resona-logo-horizontal-dark@2x.png">
+    <img src="brand/png/resona-logo-horizontal-light@2x.png" alt="Resona" width="320">
+  </picture>
 </p>
 
 A desktop music player for your own library, focused on consistent loudness, per-playlist volume and honest listening statistics.
